@@ -1,0 +1,14 @@
+body { margin: 0; background: radial-gradient(circle at top, #0b2a4a, #030812 70%) fixed; color: #eaf4ff; font-family: system-ui, sans-serif; }
+main { max-width: 760px; margin: auto; padding: 24px 16px; }
+h1 { text-align: center; }
+form { display: flex; flex-wrap: wrap; gap: 8px; }
+input { flex: 1 1 240px; padding: 12px; border-radius: 8px; border: 1px solid #2c5b8a; background: #071526; color: inherit; }
+button { padding: 12px 18px; border: 0; border-radius: 8px; background: #ff5a3c; color: #fff; font-weight: 700; cursor: pointer; }
+button:disabled { opacity: .6; }
+.sharks { display: flex; gap: 12px; margin: 24px 0; }
+.shark { flex: 1; text-align: center; padding: 16px 4px; border: 2px solid #1d3f63; border-radius: 12px; transition: .2s; }
+.shark span { display: block; font-size: 40px; }
+.shark.active { border-color: #ff5a3c; transform: scale(1.07); box-shadow: 0 0 24px #ff5a3c88; }
+.line, .verdict { background: #0a1d33; padding: 12px 16px; border-radius: 10px; }
+.verdict { margin-top: 20px; border: 2px solid #ff5a3c; }
+.error { color: #ff9c8a; }
